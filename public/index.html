@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Employee Leave System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Login</h2>
+  <input id="email" placeholder="Email"><br>
+  <input id="password" type="password" placeholder="Password"><br>
+  <button onclick="login()">Login</button>
+  <p>New user? <a href="#" onclick="showRegister()">Register</a></p>
+
+  <div id="register" style="display:none;">
+    <h2>Register</h2>
+    <input id="name" placeholder="Name"><br>
+    <input id="regEmail" placeholder="Email"><br>
+    <input id="regPassword" type="password" placeholder="Password"><br>
+    <select id="role">
+      <option value="employee">Employee</option>
+      <option value="manager">Manager</option>
+    </select><br>
+    <button onclick="register()">Register</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
